@@ -1,0 +1,45 @@
+{
+  "name": "mystical-tarot-divination",
+  "version": "1.0.0",
+  "description": "🔮 神秘塔罗殿堂 - 专业的在线塔罗牌占卜网站，提供78张伟特系塔罗牌占卜服务",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 3000",
+    "start": "python -m http.server 8080",
+    "build": "echo 'Static site - no build required'",
+    "preview": "python -m http.server 4173"
+  },
+  "keywords": [
+    "tarot",
+    "divination",
+    "mystical",
+    "fortune-telling",
+    "waite-smith",
+    "占卜",
+    "塔罗牌",
+    "命运指引"
+  ],
+  "author": {
+    "name": "塔罗殿堂",
+    "email": "mystical@tarot.com"
+  },
+  "license": "MIT",
+  "homepage": "https://mystical-tarot-divination.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/mystical-tarot-divination.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "vercel": {
+    "public": true
+  }
+}

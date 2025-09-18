@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘塔罗 - 伟特系占卜殿堂</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="专业的塔罗牌在线占卜网站，提供78张伟特系塔罗牌占卜服务，支持单日指引、三牌阵、凯尔特十字阵等多种牌阵">
+    <meta name="keywords" content="塔罗牌,占卜,算命,伟特塔罗,在线占卜,命运指引,神秘学">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
+</head>
+<body>
+    <div class="starfield"></div>
+
+    <header class="main-header">
+        <h1 class="mystical-title">神秘塔罗殿堂</h1>
+        <p class="subtitle">探寻命运之轮，解读时空奥秘</p>
+    </header>
+
+    <main class="container">
+        <!-- 牌阵选择区域 -->
+        <section class="spread-selector">
+            <h2>选择你的命运牌阵</h2>
+            <div class="spread-options">
+                <button class="spread-btn" data-spread="daily">
+                    <div class="spread-icon">🌙</div>
+                    <h3>单日指引</h3>
+                    <p>新月悬空式呈现</p>
+                </button>
+                <button class="spread-btn" data-spread="threecards">
+                    <div class="spread-icon">🔮</div>
+                    <h3>三牌阵</h3>
+                    <p>过去·现在·未来</p>
+                </button>
+                <button class="spread-btn" data-spread="celtic">
+                    <div class="spread-icon">✨</div>
+                    <h3>凯尔特十字</h3>
+                    <p>星芒轨迹排列</p>
+                </button>
+            </div>
+        </section>
+
+        <!-- 占卜区域 -->
+        <section class="divination-area" style="display: none;">
+            <div class="spread-container">
+                <!-- 单日指引 -->
+                <div class="spread daily-spread" id="daily-spread" style="display: none;">
+                    <h3>今日指引</h3>
+                    <div class="card-position" data-position="daily"></div>
+                </div>
+
+                <!-- 三牌阵 -->
+                <div class="spread three-cards-spread" id="three-cards-spread" style="display: none;">
+                    <h3>时间三重奏</h3>
+                    <div class="three-cards-layout">
+                        <div class="card-position past" data-position="past">
+                            <span class="position-label">过去</span>
+                        </div>
+                        <div class="card-position present" data-position="present">
+                            <span class="position-label">现在</span>
+                        </div>
+                        <div class="card-position future" data-position="future">
+                            <span class="position-label">未来</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 凯尔特十字 -->
+                <div class="spread celtic-spread" id="celtic-spread" style="display: none;">
+                    <h3>凯尔特十字阵</h3>
+                    <div class="celtic-layout">
+                        <div class="card-position" data-position="0"><span class="position-label">现状</span></div>
+                        <div class="card-position" data-position="1"><span class="position-label">挑战</span></div>
+                        <div class="card-position" data-position="2"><span class="position-label">远方过去</span></div>
+                        <div class="card-position" data-position="3"><span class="position-label">近期过去</span></div>
+                        <div class="card-position" data-position="4"><span class="position-label">可能未来</span></div>
+                        <div class="card-position" data-position="5"><span class="position-label">近期未来</span></div>
+                        <div class="card-position" data-position="6"><span class="position-label">你的态度</span></div>
+                        <div class="card-position" data-position="7"><span class="position-label">外在影响</span></div>
+                        <div class="card-position" data-position="8"><span class="position-label">内心渴望</span></div>
+                        <div class="card-position" data-position="9"><span class="position-label">最终结果</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button id="draw-cards" class="mystical-btn">开始占卜</button>
+                <button id="reset-spread" class="mystical-btn secondary">重新选择</button>
+            </div>
+        </section>
+
+        <!-- 解读区域 -->
+        <section class="interpretation-area" style="display: none;">
+            <h2>命运解读</h2>
+            <div class="interpretation-content">
+                <div class="selected-cards"></div>
+                <div class="reading-text"></div>
+            </div>
+            <button id="new-reading" class="mystical-btn">开启新的占卜</button>
+        </section>
+    </main>
+
+    <!-- 塔罗牌库（隐藏） -->
+    <div class="card-deck" style="display: none;"></div>
+
+    <footer class="mystical-footer">
+        <p>✨ 命运掌握在你手中，塔罗只是指引明灯 ✨</p>
+    </footer>
+
+    <script src="tarot-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
